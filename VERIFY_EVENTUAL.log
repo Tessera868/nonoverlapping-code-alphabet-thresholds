@@ -1,0 +1,10 @@
+grid first shifted coeffs [286656, 1072, 1]
+grid second shifted coeffs [483, 1]
+q lower shifted coeffs [552, 1]
+u squared tightening shifted coeffs [8266, 21]
+A-u tightening shifted coeffs [434, 1]
+upper b shifted coeffs [1372, 3]
+b upper tightening shifted coeffs [242, 3]
+quadratic denominator shifted coeffs [317466, 1128, 1]
+log lower shifted coeffs [119961, 26862, 2202, 78, 1]
+PASS exact rational and shifted-polynomial checks, cutoff 564
